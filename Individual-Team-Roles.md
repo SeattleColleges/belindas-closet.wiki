@@ -12,3 +12,4 @@ When it has been indicated that I worked in a certain role, this is what it mean
 
 - Cloud Developer: This is what I did
 
+- Testing
