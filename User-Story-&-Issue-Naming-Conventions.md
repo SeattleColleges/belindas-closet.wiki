@@ -1,8 +1,10 @@
 # User Story Naming Convention
 
 ## User Story Title
-Developers will be assigned a user story with the title in the following format:
+Developers will create and assign themselves with a user story with the title in the following format:
 - `USER STORY: <Title of User Story>`
+
+To prevent duplicate user stories, developers should assign themselves to the Github user story AND also mark the corresponding user story as assigned (with their name) on the Miro Sprint planning sheet with a sticky note.
 
 ## User Story Issue Title
 Developers will create a new issue from their assigned user story using the following naming convention:
