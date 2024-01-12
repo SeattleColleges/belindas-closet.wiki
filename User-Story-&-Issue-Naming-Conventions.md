@@ -4,7 +4,7 @@
 Developers will create and assign themselves with a user story with the title in the following format:
 - `USER STORY: <Title of User Story>`
 
-To prevent duplicate user stories, developers should check the Kanban board before creating a user story to make sure the user story doesn't already exist. After creating the user story, they should assign themselves to it _and_ also mark the corresponding user story as assigned (with their name) on the Miro sprint planning board with a sticky note.
+To prevent duplicate user stories, developers should check the Kanban board _and_ Miro sprint planning board before creating a user story to make sure the user story hasn't been claimed. Once that has been cleared, they should mark the corresponding user story on the Miro sprint planning board as claimed on a sticky note (with their name) and then create the user story on Github and assign themselves to it.
 
 ## User Story Issue Title
 Developers will create a new issue from their assigned user story using the following naming convention:
