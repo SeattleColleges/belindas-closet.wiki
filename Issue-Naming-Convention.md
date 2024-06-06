@@ -22,4 +22,4 @@ After you create the issue, you will be able to change the status. Once you star
 
 In the description box of the issue, you can make a task list which lists all of the small tasks that make up your issue. You can then check them as complete as you go.
 
-<img width="717" alt="Screenshot 2024-01-11 221841" src="https://github.com/SeattleColleges/belindas-closet/assets/77591083/2cc213f8-1247-4d3d-afb1-23279a2a076e">
+<img width="750" alt="image" src="https://github.com/SeattleColleges/belindas-closet/assets/77591083/9a6f7932-7489-43c6-b6ba-eb2b85f69682">
